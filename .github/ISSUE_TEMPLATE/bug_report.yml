@@ -1,0 +1,30 @@
+name: 问题反馈
+description: 报告功能异常或设备兼容性问题
+title: "[Bug] "
+body:
+  - type: input
+    id: model
+    attributes:
+      label: 净化器型号
+      placeholder: 例如 zhimi.airp.rma3
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Windows 和程序版本
+      placeholder: Windows 11，程序版本或源码 commit
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请说明操作顺序、预期结果与实际表现。
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 错误文字与截图
+      description: 上传前请遮盖二维码、账号、设备标识和登录凭据。
