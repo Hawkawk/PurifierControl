@@ -1,8 +1,10 @@
 <div align="center">
 
+<img src="docs/images/readme-hero-front.png" alt="PurifierControl 使用场景示意图：游戏本放在正面朝向的米家空气净化器上，通过 Windows 快捷键开关电源和循环风机预设" width="1200">
+
 # 🍃 PurifierControl
 
-**Windows 米家空气净化器控制工具**
+**在 Windows 上，快速、简单地控制米家空气净化器**
 
 全局快捷键 · 自定义风机预设 · 托盘面板 · 手机状态同步
 
@@ -17,28 +19,39 @@
 
 ---
 
-PurifierControl 常驻 Windows 通知区域，通过快捷键开关米家空气净化器、在一组自定义预设之间循环切换。需要手动调整时，单击托盘图标即可打开滑杆和预设面板。
+把小米空气净化器用作游戏本散热器时，调整风速是高频操作：游戏时需要更大的风量，日常使用时又想安静一些。打开手机米家，或在通用智能家居软件中寻找设备，都会打断当前操作。
 
-每个预设可以有自己的名称、Emoji 和档位，例如 🍃 静音、⚡ 均衡、🔥 强冷。手机米家做出的电源和档位更改，也会同步到工具中。
+PurifierControl 专注于这一个需求，常驻 Windows 通知区域，用全局快捷键开关电源、循环风机预设。单击托盘图标，也可以直接拖动滑杆或点击预设卡片。
+
+为常用风速设置自己的名称、Emoji 和档位，例如 **🍃 静音 → ⚡ 均衡 → 🔥 强冷**。手机米家做出的电源和档位更改，会同步显示在面板中。
 
 ## 效果图
 
-以下为真实运行截图，展示的是已自定义的快捷键和预设。
+同一控制面板的真实运行截图，支持跟随 Windows 应用主题切换深色和浅色。截图中的预设与快捷键均可自定义。
 
 <table>
   <tr>
-    <th width="48%">托盘控制面板</th>
-    <th width="52%">设置与风机预设</th>
+    <th width="50%">🌙 深色模式</th>
+    <th width="50%">☀️ 浅色模式</th>
   </tr>
   <tr>
     <td valign="top" align="center">
-      <img src="docs/images/control-panel.png" alt="深色控制面板，包含当前档位、风机滑杆、四个自定义预设和快捷操作" width="430">
+      <img src="docs/images/control-panel-dark.png" alt="深色控制面板：当前第 6 档，包含风机滑杆、静音／均衡／强冷预设卡片及电源、循环预设、设置按钮" width="488">
     </td>
     <td valign="top" align="center">
-      <img src="docs/images/settings.png" alt="设置窗口，包含快捷键、开关机联动和带彩色 Emoji 的预设卡片" width="480">
+      <img src="docs/images/control-panel-light.png" alt="浅色控制面板：与深色模式相同的滑杆、预设卡片和快捷操作，采用明亮背景及蓝色强调色" width="488">
     </td>
   </tr>
 </table>
+
+<details>
+<summary>查看设置与风机预设</summary>
+
+<p align="center">
+  <img src="docs/images/settings.png" alt="设置窗口，包含快捷键、开关机联动和带彩色 Emoji 的预设卡片" width="585">
+</p>
+
+</details>
 
 ## 功能
 
