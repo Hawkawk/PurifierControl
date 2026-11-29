@@ -9,8 +9,9 @@
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows)](#运行要求)
 [![.NET Framework](https://img.shields.io/badge/.NET_Framework-4.8-512BD4)](#从源码构建)
 [![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+[![Windows build](https://github.com/Hawkawk/PurifierControl/actions/workflows/build.yml/badge.svg)](https://github.com/Hawkawk/PurifierControl/actions/workflows/build.yml)
 
-[快速开始](#快速开始) · [效果图](#效果图) · [使用说明](#使用说明) · [构建说明](#从源码构建) · [常见问题](#常见问题)
+[下载程序](https://github.com/Hawkawk/PurifierControl/releases) · [快速开始](#快速开始) · [效果图](#效果图) · [使用说明](#使用说明) · [构建说明](#从源码构建) · [常见问题](#常见问题)
 
 </div>
 
@@ -65,7 +66,7 @@ PurifierControl 常驻 Windows 通知区域，通过快捷键开关米家空气�
 
 ### 1. 获取程序
 
-如已有 `PurifierControl.exe`，直接双击运行。源码用户可以按下方的[构建说明](#从源码构建)生成单文件 EXE。
+从 [GitHub Releases](https://github.com/Hawkawk/PurifierControl/releases) 下载 `PurifierControl.exe`，直接双击运行。源码用户可以按下方的[构建说明](#从源码构建)生成单文件 EXE。
 
 ### 2. 连接净化器
 
